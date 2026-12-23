@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { absoluteUrl, isoDateTime, xmlEscape } from "../lib/markup.js";
+import { absoluteUrl, hasPostsForLang, isoDateTime, xmlEscape } from "../lib/markup.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const copyPath = path.join(here, "_data", "copy.js");
@@ -30,8 +30,9 @@ export function render(data) {
 
   for (const [key, page] of Object.entries(routes)) {
     if (key === "feed") continue;
-    for (const url of Object.values(page)) {
+    for (const [lang, url] of Object.entries(page)) {
       if (typeof url !== "string" || url.endsWith(".xml")) continue;
+      if (key === "thoughts" && !hasPostsForLang(data.collections.posts, lang)) continue;
       entries.push({ url, lastmod: fixedLastmod });
     }
   }

@@ -3,9 +3,10 @@ layout: layouts/base.njk
 ---
 <div class="page home">
   {% set home = copy[lang].home %}
+  {% set hasWriting = collections.posts | hasPostsForLang(lang) %}
   <div class="home-intro">
     <h1>{{ home.heading }}</h1>
-    <p class="lede">{{ home.lede }}</p>
+    <p class="lede">{% if hasWriting %}{{ home.ledeWithWriting }}{% else %}{{ home.lede }}{% endif %}</p>
     {% for item in home.experience %}
     <section>
       <h2>{{ item.heading }}</h2>

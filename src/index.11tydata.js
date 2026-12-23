@@ -7,6 +7,11 @@ export default {
   routeKey: "home",
   permalink: (data) => data.routes[data.routeKey][data.lang],
   eleventyComputed: {
-    description: (data) => data.copy[data.lang].site.description,
+    description: (data) => {
+      const site = data.copy[data.lang].site;
+      const posts = data.collections?.posts || [];
+      const hasWriting = posts.some((post) => (post.data.lang || "sv") === data.lang);
+      return hasWriting ? site.descriptionWithWriting : site.description;
+    },
   },
 };
