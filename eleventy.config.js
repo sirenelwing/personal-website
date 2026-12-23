@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import { absoluteUrl, isoDateTime } from "./lib/markup.js";
+import { absoluteUrl, hasPostsForLang, isoDateTime } from "./lib/markup.js";
 
 const fontFiles = [
   "source-serif-4-latin-wght-normal.woff2",
@@ -99,8 +99,25 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addTransform("responsive-tables", (content, outputPath) => {
-    if (!outputPath?.endsWith(".html") || !content.includes("<table")) return content;
+    if (!outputPath?.endsWith?.(".html") || !content.includes("<table")) return content;
     return content.replaceAll("<table", '<div class="table-wrap"><table').replaceAll("</table>", "</table></div>");
+  });
+
+  // Pagination cannot see the posts collection early enough to skip a language.
+  // After a production build, drop the thoughts index when that language wrote no posts.
+  eleventyConfig.on("eleventy.after", () => {
+    if (process.env.ELEVENTY_RUN_MODE !== "build") return;
+    const indexes = [
+      { dir: "dist/tankar", file: "dist/tankar/index.html" },
+      { dir: "dist/en/thoughts", file: "dist/en/thoughts/index.html" },
+    ];
+    for (const target of indexes) {
+      if (!fs.existsSync(target.dir)) continue;
+      const hasPost = fs.readdirSync(target.dir, { withFileTypes: true }).some((entry) => entry.isDirectory());
+      if (hasPost) continue;
+      fs.rmSync(target.file, { force: true });
+      if (fs.readdirSync(target.dir).length === 0) fs.rmSync(target.dir, { recursive: true, force: true });
+    }
   });
 
   eleventyConfig.addFilter("groupByOrg", (items) => {
@@ -197,14 +214,16 @@ export default function (eleventyConfig) {
     };
 
     const websiteId = `${absoluteUrl(site.url, homePath)}#website`;
-    const pageDescription = data.description || t.site.description;
+    const writingPublished = hasPostsForLang(data.collections?.posts, lang);
+    const siteDescription = writingPublished ? t.site.descriptionWithWriting : t.site.description;
+    const pageDescription = data.description || siteDescription;
     const graph = [
       person,
       {
         "@type": "WebSite",
         "@id": websiteId,
         name: site.name,
-        description: t.site.description,
+        description: siteDescription,
         url: absoluteUrl(site.url, homePath),
         image: ogImage,
         inLanguage: ["sv", "en"],
@@ -281,6 +300,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("postsForLang", (posts, lang) =>
     (posts || []).filter((post) => (post.data.lang || "sv") === lang)
   );
+
+  eleventyConfig.addFilter("hasPostsForLang", (posts, lang) => hasPostsForLang(posts, lang));
 
   eleventyConfig.addFilter("adjacentInLang", (posts, url, lang) => {
     const list = (posts || []).filter((post) => (post.data.lang || "sv") === lang);

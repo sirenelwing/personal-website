@@ -3,6 +3,8 @@ layout: layouts/base.njk
 ---
 <div class="page now">
   {% set now = copy[lang].now %}
+  {% set hasWriting = collections.posts | hasPostsForLang(lang) %}
+  {% set paragraphs = now.paragraphsWithWriting if hasWriting else now.paragraphs %}
   <header class="page-header">
     <h1>{{ now.documentTitle }}</h1>
     <p class="lede">{{ now.lede }}</p>
@@ -10,12 +12,14 @@ layout: layouts/base.njk
   </header>
 
   <div class="about-prose">
-    {% for paragraph in now.paragraphs %}
+    {% for paragraph in paragraphs %}
     <p>{{ paragraph }}</p>
     {% endfor %}
   </div>
 
+  {% if hasWriting %}
   <p class="back-link">
     <a href="{{ routes.thoughts[lang] | url }}">{{ now.writingLink }}</a>
   </p>
+  {% endif %}
 </div>

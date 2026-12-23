@@ -23,14 +23,16 @@ Writes the finished files to `dist/`.
 |------|--------|
 | Name, email, LinkedIn, GitHub | [`src/_data/site.json`](src/_data/site.json) |
 | Copy (sv/en) | [`src/_data/copy.js`](src/_data/copy.js) |
-| Fixed page URLs | [`src/_data/routes.json`](src/_data/routes.json) — `/`, `/cv/`, `/tankar/`, `/nu/`, `/lankar/` and their `/en/` counterparts |
+| Fixed page URLs | [`src/_data/routes.json`](src/_data/routes.json) — `/`, `/cv/`, `/tankar/`, `/nu/`, `/lankar/` and their `/en/` counterparts. `/tankar/` and `/en/thoughts/` are published only when that language has at least one public post |
 | Update “Now” | Edit `now` in [`src/_data/copy.js`](src/_data/copy.js) (sv + en), including the `updated` line |
 | New blog post | `src/blog/posts/*.md` with `title`, `description`, `date`, `lang`, a shared `i18nKey`, and a language-specific `permalink`. The layout comes from `posts.json` |
 | Draft | `draft: true` in front matter — shown by `npm run serve`, omitted from `npm run build` |
 | Scheduled post | Set `date` in the future (no `draft`) — previewed locally; omitted from production until that day. A daily GitHub Actions rebuild publishes it without an extra push |
-| Feed | `/feed.xml` (Swedish) and `/en/feed.xml` (English) |
+| Feed | `/feed.xml` (Swedish) and `/en/feed.xml` (English). Linked from the site only when that language has a public post |
 
-Languages: Swedish at `/`, `/cv/`, `/tankar/`, `/nu/`, `/lankar/`; English under `/en/`. Switch with the link in the menu when a translation exists.
+Languages: Swedish at `/`, `/cv/`, `/nu/`, `/lankar/`, and `/tankar/` when Swedish posts are public; English under `/en/`, with `/en/thoughts/` when English posts are public. Switch with the link in the menu when a translation exists.
+
+Until a language has a public post, production hides the Tankar/Thoughts menu item, the writing list, and the RSS link, and the home, Now, and meta copy do not say that writing is published here.
 
 ### After go-live (discoverability)
 

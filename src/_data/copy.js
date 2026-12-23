@@ -6,6 +6,8 @@ export default {
     site: {
       title: "Systemutvecklare",
       description:
+        "Systemutvecklare i Göteborg. Jag bygger .NET-system på Liseberg och har lett utvecklingsteam.",
+      descriptionWithWriting:
         "Systemutvecklare i Göteborg. Jag bygger .NET-system på Liseberg, har lett utvecklingsteam och skriver om prioritering och tekniska beslut.",
       location: "Göteborg",
     },
@@ -21,7 +23,8 @@ export default {
     },
     home: {
       heading: "Systemutvecklare",
-      lede: "Jag bygger system. Här skriver jag om det som fastnar från jobbet: oftast prioritering när behoven krockar, och hur vi får tekniken att hålla i vardagen.",
+      lede: "Jag bygger system. Här finns mitt CV och vad jag arbetar med just nu.",
+      ledeWithWriting: "Jag bygger system. Här skriver jag om det som fastnar från jobbet: oftast prioritering när behoven krockar, och hur vi får tekniken att hålla i vardagen.",
       experience: [
         {
           heading: "Mitt uppdrag i dag",
@@ -47,6 +50,11 @@ export default {
       updated: "Uppdaterad december 2026",
       writingLink: "Till tankar",
       paragraphs: [
+        "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
+        "Just nu testar jag AI-agenter på konkreta utvecklingsuppgifter och tittar på vad som faktiskt sparar tid.",
+        "Jag bygger vidare på den här sajten.",
+      ],
+      paragraphsWithWriting: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
         "Just nu testar jag AI-agenter på konkreta utvecklingsuppgifter och tittar på vad som faktiskt sparar tid.",
         "Jag bygger vidare på den här sajten och skriver om prioritering och hur vi får arbetet gjort.",
@@ -159,6 +167,8 @@ export default {
     site: {
       title: "System Developer",
       description:
+        "System developer in Gothenburg. I build .NET systems at Liseberg and have led development teams.",
+      descriptionWithWriting:
         "System developer in Gothenburg. I build .NET systems at Liseberg, have led development teams, and write about prioritisation and technical decisions.",
       location: "Gothenburg",
     },
@@ -174,7 +184,8 @@ export default {
     },
     home: {
       heading: "System developer",
-      lede: "I build systems. Here I write about what sticks from the job: usually prioritisation when needs collide, and how we keep the tech working day to day.",
+      lede: "I build systems. This site has my CV and what I am working on now.",
+      ledeWithWriting: "I build systems. Here I write about what sticks from the job: usually prioritisation when needs collide, and how we keep the tech working day to day.",
       experience: [
         {
           heading: "My current role",
@@ -200,6 +211,11 @@ export default {
       updated: "Updated December 2026",
       writingLink: "To thoughts",
       paragraphs: [
+        "At Liseberg I build .NET systems for guests and staff.",
+        "Right now I'm trying AI agents on concrete development tasks and watching what actually saves time.",
+        "I'm still building this site.",
+      ],
+      paragraphsWithWriting: [
         "At Liseberg I build .NET systems for guests and staff.",
         "Right now I'm trying AI agents on concrete development tasks and watching what actually saves time.",
         "I'm still building this site, and writing about prioritisation and how we get the work done.",

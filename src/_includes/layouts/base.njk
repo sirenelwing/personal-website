@@ -70,7 +70,8 @@
   {% endfor %}
   <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ equivalents.sv | url }}">
   {% endif %}
-  {% if not is404 %}
+  {% set hasWriting = collections.posts | hasPostsForLang(currentLang) %}
+  {% if not is404 and hasWriting %}
   <link rel="alternate" type="application/atom+xml" title="{{ t.thoughts.heading }}" href="{{ routes.feed[currentLang] | url }}">
   {% endif %}
   <link rel="me" href="{{ site.links.email }}">
@@ -96,9 +97,11 @@
         <li>
           <a href="{{ routes.cv[currentLang] | url }}" {% if routeKey == "cv" %}aria-current="page"{% endif %}>{{ t.nav.about }}</a>
         </li>
+        {% if hasWriting %}
         <li>
           <a href="{{ routes.thoughts[currentLang] | url }}" {% if routeKey == "thoughts" %}aria-current="page"{% elif routes.thoughts[currentLang] in page.url %}aria-current="location"{% endif %}>{{ t.nav.thoughts }}</a>
         </li>
+        {% endif %}
       </ul>
       <ul class="site-nav-list">
         {% if alternateUrl %}
@@ -140,7 +143,7 @@
           {% if site.links.github and site.links.github != "https://github.com/" %}
           <li><a href="{{ site.links.github }}" rel="me external noopener">GitHub</a></li>
           {% endif %}
-          {% if not is404 %}
+          {% if not is404 and hasWriting %}
           <li><a href="{{ routes.feed[currentLang] | url }}" rel="alternate" type="application/atom+xml">{{ t.footer.feed }}</a></li>
           {% endif %}
         </ul>
