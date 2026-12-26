@@ -51,13 +51,13 @@ export default {
       writingLink: "Till tankar",
       paragraphs: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "Just nu testar jag AI-agenter på konkreta utvecklingsuppgifter och tittar på vad som faktiskt sparar tid.",
-        "Jag bygger vidare på den här sajten.",
+        "I januari fokuserar jag på att en kort instruktion för hur teamet använder AI i utvecklingen faktiskt används, och på en baslinje för hur arbetet går.",
+        "Januari håller jag fri från nytt systembygge.",
       ],
       paragraphsWithWriting: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "Just nu testar jag AI-agenter på konkreta utvecklingsuppgifter och tittar på vad som faktiskt sparar tid.",
-        "Jag bygger vidare på den här sajten och skriver om prioritering och hur vi får arbetet gjort.",
+        "I januari fokuserar jag på att en kort instruktion för hur teamet använder AI i utvecklingen faktiskt används, och på en baslinje för hur arbetet går.",
+        "Januari håller jag fri från nytt systembygge. Jag skriver om prioritering och hur vi får arbetet gjort.",
       ],
     },
     links: {
@@ -212,13 +212,13 @@ export default {
       writingLink: "To thoughts",
       paragraphs: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "Right now I'm trying AI agents on concrete development tasks and watching what actually saves time.",
-        "I'm still building this site.",
+        "In January I'm focusing on making sure a short instruction for how the team uses AI in development is actually in use, and on a baseline of how the work is going.",
+        "I'm keeping January free of new system building.",
       ],
       paragraphsWithWriting: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "Right now I'm trying AI agents on concrete development tasks and watching what actually saves time.",
-        "I'm still building this site, and writing about prioritisation and how we get the work done.",
+        "In January I'm focusing on making sure a short instruction for how the team uses AI in development is actually in use, and on a baseline of how the work is going.",
+        "I'm keeping January free of new system building. I'm writing about prioritisation and how we get the work done.",
       ],
     },
     links: {
