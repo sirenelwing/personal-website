@@ -51,15 +51,15 @@ export default {
       writingLink: "Till tankar",
       paragraphs: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "Jag fokuserar på hur teamet använder AI i utvecklingsarbetet.",
+        "I utvecklingsarbetet fokuserar jag på hur teamet använder AI.",
         "Jag bygger och utvecklar den här sajten.",
-        "Jag utvecklar privat ett verktyg för hushållsekonomi hemma.",
+        "Privat utvecklar jag ett verktyg för hushållet.",
       ],
       paragraphsWithWriting: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "Jag fokuserar på hur teamet använder AI i utvecklingsarbetet.",
+        "I utvecklingsarbetet fokuserar jag på hur teamet använder AI.",
         "Jag bygger och utvecklar den här sajten och skriver om prioritering och hur vi får arbetet gjort.",
-        "Jag utvecklar privat ett verktyg för hushållsekonomi hemma.",
+        "Privat utvecklar jag ett verktyg för hushållet.",
       ],
     },
     links: {
@@ -214,15 +214,15 @@ export default {
       writingLink: "To thoughts",
       paragraphs: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "I'm focusing on how the team uses AI in development work.",
+        "In development work, I'm focusing on how the team uses AI.",
         "I'm building and developing this site.",
-        "I'm privately developing a household economy tool for use at home.",
+        "Privately, I'm developing a tool for household use.",
       ],
       paragraphsWithWriting: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "I'm focusing on how the team uses AI in development work.",
+        "In development work, I'm focusing on how the team uses AI.",
         "I'm building and developing this site, and writing about prioritisation and how we get the work done.",
-        "I'm privately developing a household economy tool for use at home.",
+        "Privately, I'm developing a tool for household use.",
       ],
     },
     links: {
