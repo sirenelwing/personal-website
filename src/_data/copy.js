@@ -51,15 +51,15 @@ export default {
       writingLink: "Till tankar",
       paragraphs: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "Just nu fokuserar jag på hur teamet använder AI i utvecklingsarbetet.",
-        "Just nu bygger och utvecklar jag den här sajten.",
-        "Just nu utvecklar jag privat ett verktyg för hushållsekonomi hemma.",
+        "Jag fokuserar på hur teamet använder AI i utvecklingsarbetet.",
+        "Jag bygger och utvecklar den här sajten.",
+        "Jag utvecklar privat ett verktyg för hushållsekonomi hemma.",
       ],
       paragraphsWithWriting: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "Just nu fokuserar jag på hur teamet använder AI i utvecklingsarbetet.",
-        "Just nu bygger och utvecklar jag den här sajten och skriver om prioritering och hur vi får arbetet gjort.",
-        "Just nu utvecklar jag privat ett verktyg för hushållsekonomi hemma.",
+        "Jag fokuserar på hur teamet använder AI i utvecklingsarbetet.",
+        "Jag bygger och utvecklar den här sajten och skriver om prioritering och hur vi får arbetet gjort.",
+        "Jag utvecklar privat ett verktyg för hushållsekonomi hemma.",
       ],
     },
     links: {
@@ -214,15 +214,15 @@ export default {
       writingLink: "To thoughts",
       paragraphs: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "Right now I'm focusing on how the team uses AI in development work.",
-        "Right now I'm building and developing this site.",
-        "Right now I'm privately developing a household economy tool for use at home.",
+        "I'm focusing on how the team uses AI in development work.",
+        "I'm building and developing this site.",
+        "I'm privately developing a household economy tool for use at home.",
       ],
       paragraphsWithWriting: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "Right now I'm focusing on how the team uses AI in development work.",
-        "Right now I'm building and developing this site, and writing about prioritisation and how we get the work done.",
-        "Right now I'm privately developing a household economy tool for use at home.",
+        "I'm focusing on how the team uses AI in development work.",
+        "I'm building and developing this site, and writing about prioritisation and how we get the work done.",
+        "I'm privately developing a household economy tool for use at home.",
       ],
     },
     links: {
