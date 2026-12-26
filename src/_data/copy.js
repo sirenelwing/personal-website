@@ -51,13 +51,15 @@ export default {
       writingLink: "Till tankar",
       paragraphs: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "Just nu testar jag AI-agenter på konkreta utvecklingsuppgifter och tittar på vad som faktiskt sparar tid.",
-        "Jag bygger vidare på den här sajten.",
+        "I utvecklingsarbetet fokuserar jag på hur teamet använder AI.",
+        "Jag bygger och utvecklar den här sajten.",
+        "Privat utvecklar jag ett verktyg för hushållet.",
       ],
       paragraphsWithWriting: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "Just nu testar jag AI-agenter på konkreta utvecklingsuppgifter och tittar på vad som faktiskt sparar tid.",
-        "Jag bygger vidare på den här sajten och skriver om prioritering och hur vi får arbetet gjort.",
+        "I utvecklingsarbetet fokuserar jag på hur teamet använder AI.",
+        "Jag bygger och utvecklar den här sajten och skriver om prioritering och hur vi får arbetet gjort.",
+        "Privat utvecklar jag ett verktyg för hushållet.",
       ],
     },
     links: {
@@ -212,13 +214,15 @@ export default {
       writingLink: "To thoughts",
       paragraphs: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "Right now I'm trying AI agents on concrete development tasks and watching what actually saves time.",
-        "I'm still building this site.",
+        "In development work, I'm focusing on how the team uses AI.",
+        "I'm building and developing this site.",
+        "Privately, I'm developing a tool for household use.",
       ],
       paragraphsWithWriting: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "Right now I'm trying AI agents on concrete development tasks and watching what actually saves time.",
-        "I'm still building this site, and writing about prioritisation and how we get the work done.",
+        "In development work, I'm focusing on how the team uses AI.",
+        "I'm building and developing this site, and writing about prioritisation and how we get the work done.",
+        "Privately, I'm developing a tool for household use.",
       ],
     },
     links: {
