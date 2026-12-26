@@ -51,13 +51,13 @@ export default {
       writingLink: "Till tankar",
       paragraphs: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "I januari fokuserar jag på att en kort instruktion för hur teamet använder AI i utvecklingen faktiskt används, och på en baslinje för hur arbetet går.",
-        "Januari håller jag fri från nytt systembygge.",
+        "Jag bygger och utvecklar den här sajten.",
+        "Privat utvecklar jag ett verktyg för hushållsekonomi hemma.",
       ],
       paragraphsWithWriting: [
         "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
-        "I januari fokuserar jag på att en kort instruktion för hur teamet använder AI i utvecklingen faktiskt används, och på en baslinje för hur arbetet går.",
-        "Januari håller jag fri från nytt systembygge. Jag skriver om prioritering och hur vi får arbetet gjort.",
+        "Jag bygger och utvecklar den här sajten och skriver om prioritering och hur vi får arbetet gjort.",
+        "Privat utvecklar jag ett verktyg för hushållsekonomi hemma.",
       ],
     },
     links: {
@@ -212,13 +212,13 @@ export default {
       writingLink: "To thoughts",
       paragraphs: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "In January I'm focusing on making sure a short instruction for how the team uses AI in development is actually in use, and on a baseline of how the work is going.",
-        "I'm keeping January free of new system building.",
+        "I'm building and developing this site.",
+        "Privately I'm developing a household economy tool for use at home.",
       ],
       paragraphsWithWriting: [
         "At Liseberg I build .NET systems for guests and staff.",
-        "In January I'm focusing on making sure a short instruction for how the team uses AI in development is actually in use, and on a baseline of how the work is going.",
-        "I'm keeping January free of new system building. I'm writing about prioritisation and how we get the work done.",
+        "I'm building and developing this site, and writing about prioritisation and how we get the work done.",
+        "Privately I'm developing a household economy tool for use at home.",
       ],
     },
     links: {
