@@ -8,7 +8,7 @@ personal-website/
       human-writing/           # Anti-AI-tell writing skill (SKILL.md + reference.md)
   CODING_STYLE.md              # Naming and conventions
   PROJECT_STRUCTURE.md         # This file
-  README.md                    # Build, preview, Markdown post formatting, GitHub Pages + domain
+  README.md                    # Site, stack, build, preview, Markdown post formatting, GitHub Pages + domain
   PROMPT.txt                   # Local agent instructions only (gitignored; not published)
   package.json
   eleventy.config.js
